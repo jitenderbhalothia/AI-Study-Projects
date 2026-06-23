@@ -19,7 +19,7 @@ The architecture utilizes two competing neurons running in parallel, driven by a
 ## 🛠️ Project Structure
 
 ```text
-Neurons/
+bio-spiking-visual-classifier/
 ├── .venv/                 # Isolated Python Virtual Environment (Ignored by Git)
 ├── DayNightNeuron.py      # Main SNN Web-Cam Visual Classifier Script
 └── README.md              # Project Documentation & Guide
